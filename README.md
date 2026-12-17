@@ -1,4 +1,4 @@
-# Hide / Unhide Menu
+# Hide/Unhide Menu
 
 Add Hide and Unhide to Show more options in Windows 11 File Explorer. These commands set or clear the Windows Hidden attribute on selected files and folders.
 
